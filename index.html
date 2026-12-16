@@ -6,6 +6,9 @@
     </title>
     <link rel="icon" href="/assets/favicon.png">
     <style>
+      .warn {
+        color: chartreuse;
+      }
       .bouton:hover {
          background: #2a5f73;
          transform: scale(1.05);
@@ -59,9 +62,10 @@
     </header>
   <main>
    <h1>Présentation</h1>
-  <p>Eh bien salut, je suis Arc-En-Miel, YouTuber basé sur le HTML en général et crypto (avec pas tant d'expérience que ça) (avec 1 vidéo par an si j'ai pas la flemme) de 19 ans basé en France.</p>
+  <p>Eh bien salut, je suis Arc-En-Miel, YouTuber qui travaille principalement avec HTML en général et crypto (avec pas tant d'expérience que ça) (avec 1 vidéo par an si j'ai pas la flemme) âgé de 19 ans et basé en France.</p>
   <p>Passionné et intrigué par les cryptomonnaies, du Hardware PC en général, et de la programmation.</p>
-  <p>J'ai décidé de faire une chaîne dédiée au jeux vidéo que tu peux retrouver en dessous.</p>
+  <p>J'ai décidé de faire une chaîne dédiée aux jeux vidéo que tu peux retrouver en dessous.</p>
+  <p>Passionné par la chasse aux trophées, j'ai aussi un profil Steam et PlayStation que tu peux retrouver ci-dessous sur le bouton "Trophées"</p>
   
   <h1>Ce site</h1>
   <p>Contrairement aux autres créateurs de contenu, ceci est mon propre site basé sur GitHub Pages.</p>
@@ -102,7 +106,11 @@ Ce site est surtout là pour aider les débutants et les personnes qui n’ont p
   <a href="https://xno.click/FaucetARC" class="bouton" style="color:#0BA0DB;">Faucet*</a>
   <a href="https://xno.click/brawlstars" class="bouton" style="color:#f5bc00;">Brawl Stars*</a>
   <a href="https://xno.click/ESCAPEHTML" class="bouton" style="color:#34c786;">Escape HTML !*</a>
+  <a href="https://xno.click/ArcTrophy" class="bouton" style="color: lightgoldenrodyellow ;">Trophées</a>
+  <a href="https://xno.click/ArcTradeSteam" class="bouton" style="color: pink;">Échange Steam 1:1**²</a>
   </main>
+
+  <p class="warn">*²Échange Steam 1:1 uniquement, je garde 1 unité de chaque carte, toute demande me demandant une carte que j'ai en 1 seul exemplaire sera refusée.</p>
 
   <div id="footer-container"></div>
     <script>
@@ -112,13 +120,15 @@ fetch('/assets/html/footer.html')
     document.getElementById('footer-container').innerHTML = data;
   });
 </script>
-<a style="color:#0f0f0f;">V2.001</a>
+<p>V2.01</p>
+
   
 <!--
     V1.008 : Ajout du jeu "Escape HTML !", retrais des mentions du site fait par IA et éditer par moi, ajout des concepts youtube pouvais être trouver ici (L89) et modifiquation de L79.
     V1.1 : Refonte visuel pousser et ajout de la chaîne gaming ainsi qu'une modifiquation des <h1> et description présente dedans.
     V2 : Refonte partiel du CSS et ajout d'une banderole.
     V2.001 : Bro a oublier qu'il avais 19 ans et a laisser pendant 6 mois son ancien age.
+    V2.01 : Ajout de la page "Trophy" sur le site, ainsi que le lien d'échange steam avec un warning.
 -->
 
   </body>
